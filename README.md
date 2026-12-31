@@ -1,4 +1,5 @@
-Cs Projects Projectos de codigos -- Proyecto Final de Grado http://elbotecito.runasp.net/ - 
+---------Cs Projects CodeProjects---------
+-Proyecto Final de Grado http://elbotecito.runasp.net/ - 
 adminBotecito@gmail.com - Admin123.
 -Fullstack
 
@@ -8,11 +9,15 @@ Correo: admin@tdfsantalucia.com Contraseña: Admin123!
 
 Apis Integrations - .net
 https://github.com/hackmynutts/MovieTimes.git
+(Fullstack)
 
 Cloud 
 https://github.com/Svasvil/Challenge_SebastianVasquez_-06072025-.git
+(Job Request demo )
 
-Open Code pjs
+Open Code 
 Wordpress
 https://sebasvasvil.blog/
 
+Portfolio
+https://porfolio.svasvil0211.workers.dev/
