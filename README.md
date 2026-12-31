@@ -6,8 +6,13 @@ adminBotecito@gmail.com - Admin123.
 Correo: admin@tdfsantalucia.com Contraseña: Admin123!
 -Backend.
 
--DataStructures -.NET
+Apis Integrations - .net
+https://github.com/hackmynutts/MovieTimes.git
+
+Cloud 
+https://github.com/Svasvil/Challenge_SebastianVasquez_-06072025-.git
 
 Open Code pjs
 Wordpress
 https://sebasvasvil.blog/
+
